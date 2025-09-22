@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="Calculadora">
+    <header class="calc-header">
+      <h1>Calculadora</h1>
+    </header>
+
+    <div class="display" id="display" role="textbox" aria-live="polite" aria-label="Pantalla de la calculadora">
+      <div id="expression" class="expression">0</div>
+    </div>
+
+    <div class="buttons" id="buttons" role="group" aria-label="Teclado de la calculadora">
+      <!-- fila 1 -->
+      <button class="btn func" data-action="clear" aria-label="Limpiar (Esc)">C</button>
+      <button class="btn func" data-action="back" aria-label="Borrar (Backspace)">⌫</button>
+      <button class="btn func" data-value="%" aria-label="Porcentaje">%</button>
+      <button class="btn op" data-value="/" aria-label="División">÷</button>
+
+      <!-- fila 2 -->
+      <button class="btn" data-value="7">7</button>
+      <button class="btn" data-value="8">8</button>
+      <button class="btn" data-value="9">9</button>
+      <button class="btn op" data-value="*" aria-label="Multiplicación">×</button>
+
+      <!-- fila 3 -->
+      <button class="btn" data-value="4">4</button>
+      <button class="btn" data-value="5">5</button>
+      <button class="btn" data-value="6">6</button>
+      <button class="btn op" data-value="-" aria-label="Resta">−</button>
+
+      <!-- fila 4 -->
+      <button class="btn" data-value="1">1</button>
+      <button class="btn" data-value="2">2</button>
+      <button class="btn" data-value="3">3</button>
+      <button class="btn op" data-value="+" aria-label="Suma">+</button>
+
+      <!-- fila 5 -->
+      <button class="btn" data-value="(" aria-label="Paréntesis izquierdo">(</button>
+      <button class="btn" data-value="0">0</button>
+      <button class="btn" data-value="." aria-label="Punto decimal">.</button>
+      <button class="btn equals" data-action="equals" aria-label="Igual (Enter)">=</button>
+    </div>
+
+    <footer class="calc-footer">
+      <small>Soporte de teclado: números, + - * / ( ) . %, Enter = calcular, Esc limpiar, Backspace borrar</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

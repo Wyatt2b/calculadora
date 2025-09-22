@@ -1,0 +1,40 @@
+:root{
+  --bg:#0f1724;
+  --card:#111827;
+  --accent:#06b6d4;
+  --text:#e6eef6;
+  --muted:#9aa6b2;
+  --glass: rgba(255,255,255,0.03);
+  --radius:12px;
+  --btn-pad:14px;
+}
+
+*{box-sizing:border-box;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,#071127 0%, var(--bg) 100%);color:var(--text);display:flex;align-items:center;justify-content:center;padding:24px;}
+.calculator{width:360px;max-width:96vw;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.05));border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,23,0.6);overflow:hidden;border:1px solid rgba(255,255,255,0.04);}
+
+.calc-header{padding:14px 18px;border-bottom:1px solid rgba(255,255,255,0.03);display:flex;align-items:center;justify-content:space-between;}
+.calc-header h1{font-size:1rem;margin:0;color:var(--accent);letter-spacing:0.6px;}
+
+.display{padding:20px;min-height:72px;display:flex;align-items:flex-end;justify-content:flex-end;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));}
+.expression{font-size:1.6rem;word-break:break-all;padding:4px 8px;color:var(--text);}
+
+.buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:18px;background:var(--card);}
+.btn{
+  background:var(--glass);
+  border:none;padding:var(--btn-pad) 12px;border-radius:10px;font-size:1.05rem;color:var(--text);
+  cursor:pointer;box-shadow:inset 0 -2px 0 rgba(0,0,0,0.25);
+  transition:transform .08s ease, box-shadow .08s ease;
+}
+.btn:active{transform:translateY(2px);box-shadow:none;}
+.btn.func{background:rgba(255,255,255,0.02);color:var(--muted);font-weight:600;}
+.btn.op{background:linear-gradient(180deg, rgba(6,182,212,0.08), rgba(6,182,212,0.04));color:var(--accent);font-weight:700;}
+.equals{grid-column:4 / 5;background:linear-gradient(180deg, var(--accent), #028fa6);color:#022; font-weight:800;border-radius:10px;box-shadow:0 6px 18px rgba(6,182,212,0.18);}
+.btn:focus{outline:3px solid rgba(6,182,212,0.12);outline-offset:2px;}
+
+.calc-footer{padding:12px 18px;border-top:1px solid rgba(255,255,255,0.02);font-size:0.75rem;color:var(--muted);text-align:center;}
+@media (max-width:400px){
+  .calculator{width:320px;}
+  .expression{font-size:1.3rem;}
+  .btn{padding:12px;}
+}
